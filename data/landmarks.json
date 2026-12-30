@@ -1,0 +1,82 @@
+[
+  {
+    "id": "plaza-de-armas",
+    "nombre": "Plaza de Armas de Cajamarca",
+    "categoria": "turismo",
+    "coordenadas": { "lat": -7.1570, "lng": -78.5175 },
+    "alias": ["Plaza", "Centro", "Centro Histórico", "Catedral", "Iglesia San Francisco"],
+    "referencia": "Corazón del Centro Histórico"
+  },
+  {
+    "id": "unc",
+    "nombre": "Universidad Nacional de Cajamarca",
+    "categoria": "universidad",
+    "coordenadas": { "lat": -7.1674, "lng": -78.4960 },
+    "alias": ["UNC", "Nacional", "Ciudad Universitaria", "Puerta Principal UNC"],
+    "referencia": "Av. Atahualpa km 3"
+  },
+  {
+    "id": "upn",
+    "nombre": "Universidad Privada del Norte",
+    "categoria": "universidad",
+    "coordenadas": { "lat": -7.1518, "lng": -78.5055 },
+    "alias": ["UPN", "Privada del Norte"],
+    "referencia": "Vía de Evitamiento Norte cuadra 15"
+  },
+  {
+    "id": "real-plaza",
+    "nombre": "Real Plaza Cajamarca",
+    "categoria": "comercial",
+    "coordenadas": { "lat": -7.1544, "lng": -78.5058 },
+    "alias": ["Real Plaza", "Mall", "Plaza Vea", "Cineplanet", "Centro Comercial"],
+    "referencia": "Av. Vía de Evitamiento Norte"
+  },
+  {
+    "id": "hospital-regional",
+    "nombre": "Hospital Regional Docente de Cajamarca",
+    "categoria": "salud",
+    "coordenadas": { "lat": -7.1650, "lng": -78.5038 },
+    "alias": ["Hospital Regional", "Hospital", "HRDC", "Emergencias"],
+    "referencia": "Av. Larry Johnson / Av. Atahualpa"
+  },
+  {
+    "id": "banos-del-inca",
+    "nombre": "Baños del Inca",
+    "categoria": "turismo",
+    "coordenadas": { "lat": -7.1636, "lng": -78.4638 },
+    "alias": ["Baños", "Complejo Turístico", "Aguas Termales", "Plaza Baños del Inca"],
+    "referencia": "Plaza de Armas de Los Baños del Inca"
+  },
+  {
+    "id": "qhapaq-nan",
+    "nombre": "Complejo Qhapaq Ñan",
+    "categoria": "institucional",
+    "coordenadas": { "lat": -7.1632, "lng": -78.5015 },
+    "alias": ["Qhapaq Ñan", "Municipalidad", "Coliseo", "Alameda de los Incas"],
+    "referencia": "Av. La Cantuta / Alameda de los Incas"
+  },
+  {
+    "id": "terminal-terrestre",
+    "nombre": "Terminal Terrestre Atahualpa",
+    "categoria": "transporte",
+    "coordenadas": { "lat": -7.1636, "lng": -78.5082 },
+    "alias": ["Terminal", "Terminal Terrestre", "Buses Interprovinciales", "Av. Atahualpa"],
+    "referencia": "Av. Atahualpa 299"
+  },
+  {
+    "id": "mercado-central",
+    "nombre": "Mercado Central de Cajamarca",
+    "categoria": "comercial",
+    "coordenadas": { "lat": -7.1603, "lng": -78.5162 },
+    "alias": ["Mercado", "Mercado Central", "Modelo", "Jr. Amazonas"],
+    "referencia": "Jr. Amazonas / Jr. El Comercio"
+  },
+  {
+    "id": "aeropuerto",
+    "nombre": "Aeropuerto Mayor General FAP Armando Revoredo Iglesias",
+    "categoria": "transporte",
+    "coordenadas": { "lat": -7.1392, "lng": -78.4894 },
+    "alias": ["Aeropuerto", "CJA", "Vuelos", "Av. Hoyos Rubio"],
+    "referencia": "Av. Hoyos Rubio s/n"
+  }
+]

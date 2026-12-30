@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Baja! — Punto de Referencia UNC</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'negro-carbon': '#121318',
+        'mapa-fondo': '#171923',
+        'grafito': '#1D1F27',
+        'dock-oscuro': '#0B0C10',
+        'led-negro': '#090A0D',
+        'fucsia-chicha': '#FF2A85',
+        'amarillo-sol': '#FFD000',
+        'cian-electrico': '#22D3EE',
+        'azul-cobalto': '#2563EB',
+        'blanco': '#FFFFFF',
+        'gris-plata': '#94A3B8',
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'error': '#EF4444',
+        'dark-surface': '#121318',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-low': '#171923',
+        'dark-surface-container-lowest': '#0B0C10',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-primary': '#BA005C',
+        'dark-on-primary': '#FFFFFF',
+        'dark-secondary': '#FFD000',
+        'dark-on-secondary': '#121318',
+        'dark-outline': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card': '20px',
+        'sheet': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-negro-carbon text-blanco font-body antialiased selection:bg-fucsia-chicha selection:text-blanco">
+
+  <div class="relative w-full min-h-[884px] bg-negro-carbon flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. PARTE SUPERIOR (55%): Mapa oscuro minimalista centrado en el pin de UNC -->
+    <section class="relative w-full h-[486px] min-h-[430px] bg-mapa-fondo overflow-hidden shrink-0" aria-label="Mapa centrado en Universidad Nacional de Cajamarca" data-stitch-vh="h-[486px]===h-[55vh]">
+      <svg class="w-full h-full" viewBox="0 0 390 486" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <filter id="route-glow" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="4.5" result="blur"></feGaussianBlur>
+            <feMerge>
+              <feMergeNode in="blur"></feMergeNode>
+              <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Fondo del mapa -->
+        <rect width="390" height="486" fill="#171923"></rect>
+
+        <!-- Manzanas urbanas y campus universitario -->
+        <g fill="#1C1F2B">
+          <rect x="20" y="26" width="70" height="58" rx="8"></rect>
+          <rect x="106" y="24" width="84" height="60" rx="8"></rect>
+          <rect x="206" y="26" width="80" height="58" rx="8"></rect>
+          <rect x="302" y="24" width="68" height="60" rx="8"></rect>
+          <rect x="18" y="104" width="72" height="72" rx="8"></rect>
+          <rect x="106" y="104" width="84" height="72" rx="8"></rect>
+          <rect x="206" y="104" width="80" height="72" rx="8"></rect>
+          <rect x="302" y="104" width="70" height="72" rx="8"></rect>
+          <rect x="20" y="196" width="70" height="76" rx="8"></rect>
+          <!-- Bloque destacado Campus UNC -->
+          <rect x="108" y="194" width="176" height="92" rx="12" fill="#202434" stroke="#FFD000" stroke-opacity="0.18" stroke-width="1.2"></rect>
+          <rect x="302" y="196" width="68" height="76" rx="8"></rect>
+          <rect x="20" y="294" width="70" height="72" rx="8"></rect>
+          <rect x="106" y="302" width="84" height="68" rx="8"></rect>
+          <rect x="206" y="302" width="80" height="68" rx="8"></rect>
+          <rect x="302" y="294" width="68" height="72" rx="8"></rect>
+          <rect x="20" y="384" width="70" height="68" rx="8"></rect>
+          <rect x="106" y="386" width="84" height="66" rx="8"></rect>
+          <rect x="206" y="386" width="80" height="66" rx="8"></rect>
+          <rect x="302" y="384" width="68" height="68" rx="8"></rect>
+        </g>
+
+        <!-- Red de calles secundarias -->
+        <g stroke="#252938" stroke-width="2.5" stroke-linecap="round">
+          <path d="M-10 94 L400 94"></path>
+          <path d="M-10 185 L400 185"></path>
+          <path d="M-10 293 L400 293"></path>
+          <path d="M-10 375 L400 375"></path>
+          <path d="M98 -10 L98 496"></path>
+          <path d="M198 -10 L198 496"></path>
+          <path d="M294 -10 L294 496"></path>
+        </g>
+
+        <!-- Avenidas principales -->
+        <g stroke="#2F3548" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-10 292 L 195 243 L 400 192"></path>
+          <path d="M72 -10 L 148 240 L 210 496"></path>
+          <path d="M335 -10 L 265 230 L 220 496"></path>
+        </g>
+
+        <!-- Etiqueta discreta de avenida -->
+        <text x="58" y="286" transform="rotate(-14 58 286)" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.8">AV. ATAHUALPA</text>
+
+        <!-- Rutas que pasan por UNC en Azul Cobalto (#2563EB) y Cian Eléctrico (#22D3EE) -->
+        <path d="M 18 358 L 98 292 L 195 243 L 288 186 L 372 112" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#route-glow)"></path>
+        <path d="M 66 28 L 132 184 L 195 243 L 266 296 L 355 398" stroke="#22D3EE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#route-glow)"></path>
+
+        <!-- Paraderos cercanos sobre las rutas -->
+        <circle cx="98" cy="292" r="4.5" fill="#171923" stroke="#2563EB" stroke-width="2.5"></circle>
+        <circle cx="288" cy="186" r="4.5" fill="#171923" stroke="#2563EB" stroke-width="2.5"></circle>
+        <circle cx="132" cy="184" r="4.5" fill="#171923" stroke="#22D3EE" stroke-width="2.5"></circle>
+        <circle cx="266" cy="296" r="4.5" fill="#171923" stroke="#22D3EE" stroke-width="2.5"></circle>
+      </svg>
+
+      <!-- Pin brillante destacado en Amarillo Sol (#FFD000) con ícono de universidad -->
+      <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 flex flex-col items-center pointer-events-none">
+        <div class="relative flex items-center justify-center">
+          <span class="absolute w-16 h-16 rounded-full bg-amarillo-sol/25 blur-sm" aria-hidden="true"></span>
+          <div class="relative w-12 h-12 rounded-full bg-amarillo-sol border-2 border-negro-carbon shadow-xl flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px] text-negro-carbon" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">school</span>
+          </div>
+        </div>
+        <div class="w-0 h-0 border-l-[7px] border-l-transparent border-r-[7px] border-r-transparent border-t-[9px] border-t-amarillo-sol -mt-0.5" aria-hidden="true"></div>
+        <span class="mt-1 px-2.5 py-0.5 rounded-full bg-negro-carbon/95 border border-amarillo-sol/50 text-amarillo-sol font-label text-label-sm shadow-lg">
+          UNC
+        </span>
+      </div>
+
+      <!-- Botón circular oscuro flotante para volver -->
+      <header class="absolute top-0 inset-x-0 z-10 px-page-margin pt-4 flex items-center justify-between">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Volver al mapa" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-grafito/90 backdrop-blur-md border border-blanco/10 text-blanco shadow-lg transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+      </header>
+    </section>
+
+    <!-- 2. PARTE INFERIOR (45%): Bottom sheet compacto en negro carbón (#121318) -->
+    <main class="relative z-20 -mt-6 flex-1 rounded-t-sheet bg-negro-carbon border-t border-blanco/10 px-page-margin pt-3 pb-6 flex flex-col justify-between gap-gutter-md shadow-2xl">
+
+      <div class="w-full flex flex-col gap-gutter-md">
+        <!-- Tirador sutil -->
+        <div class="w-full flex justify-center" aria-hidden="true">
+          <div class="w-10 h-1 rounded-full bg-blanco/20"></div>
+        </div>
+
+        <!-- Categoría + Título + Subtítulo -->
+        <div class="w-full flex flex-col items-start gap-2">
+          <span data-design-text-token="label-sm" class="inline-flex items-center px-3 py-1 rounded-full bg-amarillo-sol/15 border border-amarillo-sol/35 text-amarillo-sol font-label text-label-sm">
+            Universidad
+          </span>
+
+          <div class="w-full flex flex-col gap-0.5">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-blanco">
+              Universidad Nacional de Cajamarca (UNC)
+            </h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">
+              Av. Atahualpa km 3
+            </p>
+          </div>
+        </div>
+
+        <!-- Combis que pasan por aquí -->
+        <section aria-labelledby="passing-lines-label" class="w-full flex flex-col gap-gutter-sm">
+          <h2 id="passing-lines-label" data-design-text-token="label-lg" class="font-label text-label-lg text-gris-plata">
+            Combis que pasan por aquí:
+          </h2>
+
+          <div class="w-full flex flex-col gap-gutter-sm">
+            <!-- Fila 1: Línea 1 (barra azul) -->
+            <button type="button" class="w-full p-3.5 rounded-card bg-grafito border border-blanco/10 shadow-md flex items-center gap-3 text-left transition-colors duration-state-change ease-state-change hover:border-blanco/25 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+              <span class="w-1.5 h-6 rounded-full bg-azul-cobalto shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" class="flex-1 font-label text-label-lg text-blanco">
+                Línea 1 · Cada 5 min · S/ 1.00
+              </span>
+              <span class="material-symbols-outlined text-[20px] text-gris-plata shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+
+            <!-- Fila 2: Línea 14 (barra verde) -->
+            <button type="button" class="w-full p-3.5 rounded-card bg-grafito border border-blanco/10 shadow-md flex items-center gap-3 text-left transition-colors duration-state-change ease-state-change hover:border-blanco/25 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+              <span class="w-1.5 h-6 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" class="flex-1 font-label text-label-lg text-blanco">
+                Línea 14 · Cada 8 min · S/ 1.00
+              </span>
+              <span class="material-symbols-outlined text-[20px] text-gris-plata shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Botón principal ancho en fucsia chicha (#FF2A85) -->
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-4 px-5 rounded-card bg-fucsia-chicha text-blanco font-label text-label-lg font-bold shadow-xl transition-transform duration-state-change ease-state-change active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+        <span data-design-text-token="label-lg">¿Cómo llegar aquí?</span>
+      </button>
+
+    </main>
+
+  </div>
+
+
+
+</body></html>

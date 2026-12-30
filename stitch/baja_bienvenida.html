@@ -1,0 +1,209 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Baja! — Bienvenida</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'negro-carbon': '#121318',
+        'mapa-fondo': '#171923',
+        'grafito': '#1D1F27',
+        'dock-oscuro': '#0B0C10',
+        'led-negro': '#090A0D',
+        'fucsia-chicha': '#FF2A85',
+        'amarillo-sol': '#FFD000',
+        'cian-electrico': '#22D3EE',
+        'azul-cobalto': '#2563EB',
+        'blanco': '#FFFFFF',
+        'gris-plata': '#94A3B8',
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'error': '#EF4444',
+        'dark-surface': '#121318',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-low': '#171923',
+        'dark-surface-container-lowest': '#0B0C10',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-primary': '#BA005C',
+        'dark-on-primary': '#FFFFFF',
+        'dark-secondary': '#FFD000',
+        'dark-on-secondary': '#121318',
+        'dark-outline': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card': '20px',
+        'sheet': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-negro-carbon text-blanco font-body antialiased selection:bg-fucsia-chicha selection:text-blanco">
+
+  <div class="relative w-full min-h-[884px] bg-negro-carbon overflow-hidden flex flex-col justify-between px-page-margin pt-12 pb-8" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Patrón geométrico sutilísimo de mapa urbano en gris oscurísimo + trazos luminosos discretos -->
+    <div class="absolute inset-0 z-0 pointer-events-none opacity-60" aria-hidden="true">
+      <svg class="w-full h-full" viewBox="0 0 390 884" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <filter id="route-glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur>
+            <feMerge>
+              <feMergeNode in="blur"></feMergeNode>
+              <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+          </filter>
+        </defs>
+        <g stroke="#1A1C26" stroke-width="1.25" stroke-linecap="round" opacity="0.65">
+          <path d="M-20 96 L410 82"></path>
+          <path d="M-20 198 L410 186"></path>
+          <path d="M-20 310 L410 296"></path>
+          <path d="M-20 432 L410 418"></path>
+          <path d="M-20 558 L410 546"></path>
+          <path d="M-20 684 L410 672"></path>
+          <path d="M-20 792 L410 780"></path>
+          <path d="M68 -10 L54 894"></path>
+          <path d="M164 -10 L152 894"></path>
+          <path d="M262 -10 L250 894"></path>
+          <path d="M348 -10 L338 894"></path>
+        </g>
+        <g stroke="#202330" stroke-width="2.5" stroke-linecap="round" opacity="0.6">
+          <path d="M-10 245 Q 145 270 250 340 T 410 460"></path>
+          <path d="M40 -10 L 185 380 L 290 894"></path>
+          <path d="M360 -10 L 240 420 L 110 894"></path>
+        </g>
+        <!-- Trazos luminosos discretos de ruta en cian (#22D3EE) y fucsia (#FF2A85) -->
+        <g filter="url(#route-glow-soft)" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-15 620 L 110 510 L 215 470 L 315 315 L 405 220" stroke="#22D3EE" stroke-width="2.5" stroke-opacity="0.16"></path>
+          <path d="M75 -15 L 135 230 L 250 425 L 345 640 L 405 785" stroke="#FF2A85" stroke-width="2.2" stroke-opacity="0.13"></path>
+        </g>
+        <circle cx="315" cy="315" r="3.5" fill="#22D3EE" fill-opacity="0.22"></circle>
+        <circle cx="110" cy="510" r="3.5" fill="#22D3EE" fill-opacity="0.18"></circle>
+        <circle cx="250" cy="425" r="3" fill="#FF2A85" fill-opacity="0.18"></circle>
+      </svg>
+    </div>
+
+    <!-- Espaciador superior para centrar visualmente el bloque de marca -->
+    <div class="relative z-10 h-12" aria-hidden="true"></div>
+
+    <!-- CENTRO: Logo grande ¡Baja! estilo afiche chicha + Subtítulos -->
+    <main class="relative z-10 w-full flex flex-col items-center text-center gap-gutter-lg my-auto">
+
+      <!-- Logo ¡Baja! estilo afiche chicha peruano / carga máxima -->
+      <div class="w-full flex items-center justify-center">
+        <svg width="320" height="136" viewBox="0 0 320 136" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="¡Baja!">
+          <defs>
+            <linearGradient id="chicha-hero-grad" x1="0" y1="20" x2="0" y2="90" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#C2F41B"></stop>
+              <stop offset="28%" stop-color="#F4FFAA"></stop>
+              <stop offset="65%" stop-color="#FFD000"></stop>
+              <stop offset="100%" stop-color="#FF7A00"></stop>
+            </linearGradient>
+            <linearGradient id="chicha-bolt-grad" x1="190" y1="96" x2="255" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#C2F41B"></stop>
+              <stop offset="50%" stop-color="#FFD000"></stop>
+              <stop offset="100%" stop-color="#FF7A00"></stop>
+            </linearGradient>
+          </defs>
+
+          <!-- Destellos de estrellas en amarillo (#FFD000) -->
+          <path d="M40 22 L43 30 L51 33 L43 36 L40 44 L37 36 L29 33 L37 30 Z" fill="#FFD000"></path>
+          <path d="M276 18 L278.5 24.5 L285 27 L278.5 29.5 L276 36 L273.5 29.5 L267 27 L273.5 24.5 Z" fill="#FFD000"></path>
+          <path d="M284 78 L286 83 L291 85 L286 87 L284 92 L282 87 L277 85 L282 83 Z" fill="#FFD000"></path>
+          <circle cx="56" cy="88" r="2.5" fill="#FFD000"></circle>
+          <circle cx="248" cy="22" r="2" fill="#FFD000"></circle>
+
+          <!-- Pequeño rayo dinámico debajo de la "a" y el "!" (extrusión 3D fucsia + contorno negro + relleno lima-amarillo) -->
+          <path d="M180 112 L222 103 L216 111 L258 101 L230 118 L235 111 L194 121 Z" fill="#FF2A85" stroke="#FF2A85" stroke-width="3.5" stroke-linejoin="round"></path>
+          <path d="M175 108 L217 99 L211 107 L253 97 L225 114 L230 107 L189 117 Z" fill="url(#chicha-bolt-grad)" stroke="#0B0C10" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"></path>
+
+          <!-- Extrusión 3D en fucsia chicha (#FF2A85) -->
+          <text x="171" y="86" text-anchor="middle" transform="skewX(-11)" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-size="66" font-weight="800" font-style="italic" letter-spacing="-1.5" fill="#FF2A85" stroke="#FF2A85" stroke-width="8" stroke-linejoin="round">¡Baja!</text>
+          <text x="167" y="82" text-anchor="middle" transform="skewX(-11)" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-size="66" font-weight="800" font-style="italic" letter-spacing="-1.5" fill="#FF2A85" stroke="#FF2A85" stroke-width="8" stroke-linejoin="round">¡Baja!</text>
+
+          <!-- Contorno negro + Degradado verde lima, destello blanco, amarillo sol y naranja -->
+          <text x="162" y="77" text-anchor="middle" transform="skewX(-11)" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-size="66" font-weight="800" font-style="italic" letter-spacing="-1.5" fill="url(#chicha-hero-grad)" stroke="#0B0C10" stroke-width="7" paint-order="stroke" stroke-linejoin="round">¡Baja!</text>
+        </svg>
+      </div>
+
+      <!-- Textos debajo del logo en Plus Jakarta Sans / Inter -->
+      <div class="flex flex-col items-center gap-gutter-sm max-w-[300px]">
+        <h1 data-design-text-token="headline-md" class="font-headline font-bold text-headline-md text-blanco text-balance">
+          Tu combi en Cajamarca, sin adivinar.
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-gris-plata text-pretty">
+          Rutas, paraderos, tarifas y cómo reconocer cada unidad.
+        </p>
+      </div>
+
+    </main>
+
+    <!-- PARTE INFERIOR: Botón ancho fucsia chicha (16px radius) + texto discreto -->
+    <footer class="relative z-10 w-full flex flex-col items-center gap-gutter-md">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-4 px-5 rounded-lg bg-fucsia-chicha text-blanco font-label text-label-lg font-bold shadow-xl transition-transform duration-state-change ease-state-change active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+        <span data-design-text-token="label-lg">Explorar rutas</span>
+      </button>
+
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata text-center">
+        Hecho para Cajamarca · Perú
+      </p>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

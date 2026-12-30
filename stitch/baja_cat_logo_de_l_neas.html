@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Baja! — Catálogo de Líneas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'negro-carbon': '#121318',
+        'mapa-fondo': '#171923',
+        'grafito': '#1D1F27',
+        'dock-oscuro': '#0B0C10',
+        'led-negro': '#090A0D',
+        'fucsia-chicha': '#FF2A85',
+        'amarillo-sol': '#FFD000',
+        'cian-electrico': '#22D3EE',
+        'azul-cobalto': '#2563EB',
+        'blanco': '#FFFFFF',
+        'gris-plata': '#94A3B8',
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'error': '#EF4444',
+        'dark-surface': '#121318',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-low': '#171923',
+        'dark-surface-container-lowest': '#0B0C10',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-primary': '#BA005C',
+        'dark-on-primary': '#FFFFFF',
+        'dark-secondary': '#FFD000',
+        'dark-on-secondary': '#121318',
+        'dark-outline': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card': '20px',
+        'sheet': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-negro-carbon text-blanco font-body antialiased selection:bg-fucsia-chicha selection:text-blanco">
+
+  <div class="relative w-full min-h-[884px] bg-negro-carbon flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <div class="w-full px-page-margin pt-5 pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- 1. ENCABEZADO -->
+      <header class="w-full flex flex-col gap-1">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-blanco">
+          Líneas de Cajamarca
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-gris-plata">
+          Explora rutas, tarifas y cómo reconocer cada combi
+        </p>
+      </header>
+
+      <!-- 2. BUSCADOR OSCURO (#1D1F27) -->
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault();" class="w-full flex items-center gap-2.5 px-3.5 py-2.5 rounded-card bg-grafito border border-blanco/10 shadow-md">
+        <span class="material-symbols-outlined text-[20px] text-gris-plata shrink-0" aria-hidden="true">search</span>
+        <input id="catalog-search" type="search" aria-label="Buscar por número, calle o lugar" placeholder="Buscar por número, calle o lugar (ej. UNC, Mall...)" class="w-full bg-transparent border-0 p-0 text-blanco placeholder:text-gris-plata font-body text-body-sm focus:ring-0 focus:outline-none">
+      </form>
+
+      <!-- 3. FILTROS HORIZONTALES TIPO PILLS -->
+      <div class="w-full flex items-center gap-gutter-sm overflow-x-auto no-scrollbar py-0.5" role="group" aria-label="Filtrar líneas por zona">
+        <button type="button" data-filter="Todas" aria-pressed="true" class="filter-pill inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-fucsia-chicha text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+          <span data-design-text-token="label-sm">Todas</span>
+        </button>
+
+        <button type="button" data-filter="Universidades" aria-pressed="false" class="filter-pill inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-blanco/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+          <span data-design-text-token="label-sm">Universidades</span>
+        </button>
+
+        <button type="button" data-filter="Centro" aria-pressed="false" class="filter-pill inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-blanco/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+          <span data-design-text-token="label-sm">Centro</span>
+        </button>
+
+        <button type="button" data-filter="Baños del Inca" aria-pressed="false" class="filter-pill inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-blanco/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+          <span data-design-text-token="label-sm">Baños del Inca</span>
+        </button>
+
+        <button type="button" data-filter="Aeropuerto" aria-pressed="false" class="filter-pill inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-blanco/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+          <span data-design-text-token="label-sm">Aeropuerto</span>
+        </button>
+      </div>
+
+      <!-- 4. LISTA VERTICAL DE TARJETAS GRAFITO (#1D1F27) -->
+      <main id="lines-list" class="w-full flex flex-col gap-gutter-md">
+
+        <!-- Tarjeta: Línea 1 (Azul cobalto) -->
+        <article data-tags="Todas Universidades Centro Baños del Inca" data-search="01 linea 1 centro real plaza unc banos del inca combi blanca azul" class="line-card w-full p-3.5 rounded-card bg-grafito border border-blanco/10 shadow-md flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:border-blanco/20">
+          <!-- Bloque cuadrado redondeado con número -->
+          <div class="w-12 h-12 rounded-md bg-azul-cobalto text-blanco flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums">01</span>
+          </div>
+
+          <!-- Centro: Nombre, mini letrero amarillo suave, descripción visual -->
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-blanco">Línea 1</h2>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol/90 tracking-wide">
+              CENTRO · REAL PLAZA · UNC · BAÑOS
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">
+              Combi blanca con franja azul
+            </p>
+          </div>
+
+          <!-- Derecha: Frecuencia, tarifa y estrella -->
+          <div class="shrink-0 flex flex-col items-end justify-between gap-1 self-stretch">
+            <button type="button" aria-label="Marcar Línea 1 como favorita" aria-pressed="true" class="star-btn text-amarillo-sol transition-transform duration-state-change ease-state-change active:scale-90 focus-visible:outline-none">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </button>
+            <div class="flex flex-col items-end">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol tabular-nums">5 min</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-blanco tabular-nums">S/ 1.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta: Línea 14 (Verde esmeralda) -->
+        <article data-tags="Todas Universidades Centro" data-search="14 linea 14 mercado upn real plaza combi blanca verde amarilla" class="line-card w-full p-3.5 rounded-card bg-grafito border border-blanco/10 shadow-md flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:border-blanco/20">
+          <div class="w-12 h-12 rounded-md bg-success text-negro-carbon flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums">14</span>
+          </div>
+
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-blanco">Línea 14</h2>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol/90 tracking-wide">
+              MERCADO · UPN · REAL PLAZA
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">
+              Combi blanca con franja verde y amarilla
+            </p>
+          </div>
+
+          <div class="shrink-0 flex flex-col items-end justify-between gap-1 self-stretch">
+            <button type="button" aria-label="Marcar Línea 14 como favorita" aria-pressed="false" class="star-btn text-gris-plata hover:text-amarillo-sol transition-transform duration-state-change ease-state-change active:scale-90 focus-visible:outline-none">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">star</span>
+            </button>
+            <div class="flex flex-col items-end">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol tabular-nums">8 min</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-blanco tabular-nums">S/ 1.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta: Línea 07 (Naranja) -->
+        <article data-tags="Todas Centro Aeropuerto" data-search="07 linea 7 plaza ovalo musical aeropuerto combi blanca naranja" class="line-card w-full p-3.5 rounded-card bg-grafito border border-blanco/10 shadow-md flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:border-blanco/20">
+          <div class="w-12 h-12 rounded-md bg-warning text-negro-carbon flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums">07</span>
+          </div>
+
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-blanco">Línea 7</h2>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol/90 tracking-wide">
+              PLAZA · ÓVALO MUSICAL · AEROPUERTO
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">
+              Combi blanca con franja naranja
+            </p>
+          </div>
+
+          <div class="shrink-0 flex flex-col items-end justify-between gap-1 self-stretch">
+            <button type="button" aria-label="Marcar Línea 7 como favorita" aria-pressed="false" class="star-btn text-gris-plata hover:text-amarillo-sol transition-transform duration-state-change ease-state-change active:scale-90 focus-visible:outline-none">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">star</span>
+            </button>
+            <div class="flex flex-col items-end">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol tabular-nums">10 min</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-blanco tabular-nums">S/ 1.20</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta: Línea 22 (Cian) -->
+        <article data-tags="Todas Centro Universidades" data-search="22 linea 22 mollepampa centro hospital regional combi crema celeste" class="line-card w-full p-3.5 rounded-card bg-grafito border border-blanco/10 shadow-md flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:border-blanco/20">
+          <div class="w-12 h-12 rounded-md bg-cian-electrico text-negro-carbon flex items-center justify-center shrink-0">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums">22</span>
+          </div>
+
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-blanco">Línea 22</h2>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol/90 tracking-wide">
+              MOLLEPAMPA · CENTRO · HOSPITAL
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">
+              Combi crema con franja celeste
+            </p>
+          </div>
+
+          <div class="shrink-0 flex flex-col items-end justify-between gap-1 self-stretch">
+            <button type="button" aria-label="Marcar Línea 22 como favorita" aria-pressed="false" class="star-btn text-gris-plata hover:text-amarillo-sol transition-transform duration-state-change ease-state-change active:scale-90 focus-visible:outline-none">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">star</span>
+            </button>
+            <div class="flex flex-col items-end">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol tabular-nums">7 min</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-blanco tabular-nums">S/ 1.00</span>
+            </div>
+          </div>
+        </article>
+
+      </main>
+    </div>
+
+    <!-- 5. DOCK DE NAVEGACIÓN INFERIOR FLOTANTE (#0B0C10) -->
+    <div class="fixed bottom-0 inset-x-0 z-20 px-page-margin pb-4 pt-2 bg-gradient-to-t from-negro-carbon via-negro-carbon/90 to-transparent pointer-events-none">
+      <nav aria-label="Navegación principal" class="pointer-events-auto w-full p-1.5 rounded-card bg-dock-oscuro border border-blanco/10 shadow-2xl grid grid-cols-3 gap-1">
+        <button type="button" data-tab="Mapa" class="dock-tab inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full text-gris-plata hover:text-blanco font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+          <span data-design-text-token="label-lg">Mapa</span>
+        </button>
+
+        <button type="button" data-tab="Líneas" aria-current="page" class="dock-tab inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-fucsia-chicha text-blanco font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">directions_bus</span>
+          <span data-design-text-token="label-lg">Líneas</span>
+        </button>
+
+        <button type="button" data-tab="Favoritos" class="dock-tab inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full text-gris-plata hover:text-blanco font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
+          <span data-design-text-token="label-lg">Favoritos</span>
+        </button>
+      </nav>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const pills = document.querySelectorAll('.filter-pill');
+      const cards = document.querySelectorAll('.line-card');
+      const searchInput = document.getElementById('catalog-search');
+      let activeFilter = 'Todas';
+
+      function applyFilters() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        cards.forEach((card) => {
+          const tags = card.dataset.tags || '';
+          const searchText = card.dataset.search || '';
+          const matchesFilter = activeFilter === 'Todas' || tags.includes(activeFilter);
+          const matchesQuery = !query || searchText.includes(query);
+          card.classList.toggle('hidden', !(matchesFilter && matchesQuery));
+        });
+      }
+
+      pills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          activeFilter = pill.dataset.filter || 'Todas';
+          pills.forEach((p) => {
+            p.setAttribute('aria-pressed', 'false');
+            p.classList.remove('bg-fucsia-chicha');
+            p.classList.add('bg-grafito', 'border', 'border-blanco/10');
+          });
+          pill.setAttribute('aria-pressed', 'true');
+          pill.classList.remove('bg-grafito', 'border', 'border-blanco/10');
+          pill.classList.add('bg-fucsia-chicha');
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      document.querySelectorAll('.star-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pressed = btn.getAttribute('aria-pressed') === 'true';
+          btn.setAttribute('aria-pressed', String(!pressed));
+          btn.classList.toggle('text-amarillo-sol', !pressed);
+          btn.classList.toggle('text-gris-plata', pressed);
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (icon) icon.style.fontVariationSettings = !pressed ? "'FILL' 1" : "'FILL' 0";
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

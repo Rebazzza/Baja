@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.leaflet-container img.leaflet-tile {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.direction-arrow-icon {
+  background: transparent;
+  border: none;
+  pointer-events: none;
+}
+
+.landmark-pin-icon {
+  background: transparent;
+  border: none;
+}

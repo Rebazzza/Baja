@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Baja! — ¿Cómo llego?</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'negro-carbon': '#121318',
+        'mapa-fondo': '#171923',
+        'grafito': '#1D1F27',
+        'dock-oscuro': '#0B0C10',
+        'led-negro': '#090A0D',
+        'fucsia-chicha': '#FF2A85',
+        'amarillo-sol': '#FFD000',
+        'cian-electrico': '#22D3EE',
+        'azul-cobalto': '#2563EB',
+        'blanco': '#FFFFFF',
+        'gris-plata': '#94A3B8',
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'error': '#EF4444',
+        'dark-surface': '#121318',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-low': '#171923',
+        'dark-surface-container-lowest': '#0B0C10',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-primary': '#BA005C',
+        'dark-on-primary': '#FFFFFF',
+        'dark-secondary': '#FFD000',
+        'dark-on-secondary': '#121318',
+        'dark-outline': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card': '20px',
+        'sheet': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-negro-carbon text-blanco font-body antialiased selection:bg-fucsia-chicha selection:text-blanco">
+
+  <div class="w-full min-h-[884px] bg-negro-carbon px-page-margin pt-4 pb-6 flex flex-col gap-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. CABECERA OSCURA -->
+    <header class="w-full flex items-center gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Volver" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-grafito border border-blanco/10 text-blanco shrink-0 transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </button>
+      <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-blanco">
+        Planifica tu viaje
+      </h1>
+    </header>
+
+    <!-- 2. BLOQUE DE ORIGEN Y DESTINO EN TARJETA GRAFITO (#1D1F27) -->
+    <section aria-label="Origen y destino" class="w-full p-3.5 rounded-card bg-grafito border border-blanco/10 shadow-lg flex items-center gap-gutter-md">
+      <!-- Indicadores + línea conectora vertical punteada a la izquierda -->
+      <div class="flex flex-col items-center justify-between self-stretch py-3 shrink-0" aria-hidden="true">
+        <span class="w-2.5 h-2.5 rounded-full bg-cian-electrico ring-4 ring-cian-electrico/20"></span>
+        <span class="w-0 flex-1 my-1.5 border-l-2 border-dashed border-gris-plata/40"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-fucsia-chicha ring-4 ring-fucsia-chicha/20"></span>
+      </div>
+
+      <!-- Campos de texto -->
+      <div class="flex-1 min-w-0 flex flex-col gap-2">
+        <!-- Campo 1: Origen -->
+        <div class="w-full flex items-center gap-2 pb-2 border-b border-blanco/10">
+          <input id="origin-input" type="text" aria-label="Origen" value="Tu ubicación actual (Plaza de Armas)" class="w-full bg-transparent border-0 p-0 text-blanco placeholder:text-gris-plata font-body text-body-md focus:ring-0 focus:outline-none">
+        </div>
+
+        <!-- Campo 2: Destino con botón de limpiar -->
+        <div class="w-full flex items-center gap-2 pt-0.5">
+          <input id="dest-input" type="text" aria-label="Destino" placeholder="¿A dónde vas?" value="Universidad Nacional de Cajamarca (UNC)" class="w-full bg-transparent border-0 p-0 text-blanco placeholder:text-gris-plata font-body text-body-md focus:ring-0 focus:outline-none">
+          <button id="clear-dest" type="button" aria-label="Limpiar destino" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-gris-plata hover:text-blanco hover:bg-blanco/10 shrink-0 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Botón para invertir origen y destino -->
+      <button id="swap-btn" type="button" aria-label="Invertir origen y destino" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-negro-carbon border border-blanco/10 text-gris-plata hover:text-blanco shrink-0 transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">swap_vert</span>
+      </button>
+    </section>
+
+    <!-- 3. CHIPS HORIZONTALES DE LUGARES POPULARES -->
+    <section aria-label="Lugares populares" class="w-full flex items-center gap-gutter-sm overflow-x-auto no-scrollbar py-0.5">
+      <!-- COMPONENT: chip-action -->
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-place="Real Plaza" class="place-chip inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-fucsia-chicha/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+        <span data-design-text-token="label-sm">Real Plaza</span>
+      </button>
+
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-place="UPN" class="place-chip inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-fucsia-chicha/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+        <span data-design-text-token="label-sm">UPN</span>
+      </button>
+
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-place="Hospital Regional" class="place-chip inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-fucsia-chicha/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+        <span data-design-text-token="label-sm">Hospital Regional</span>
+      </button>
+
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-place="Baños del Inca" class="place-chip inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-fucsia-chicha/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+        <span data-design-text-token="label-sm">Baños del Inca</span>
+      </button>
+
+      <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-place="Aeropuerto" class="place-chip inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-grafito border border-blanco/10 text-blanco font-label text-label-sm whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:border-fucsia-chicha/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+        <span data-design-text-token="label-sm">Aeropuerto</span>
+      </button>
+    </section>
+
+    <!-- 4. SECCIÓN "RUTAS RECOMENDADAS" -->
+    <main class="w-full flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-blanco">
+          Rutas recomendadas
+        </h2>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata tabular-nums">
+          2 opciones
+        </span>
+      </div>
+
+      <!-- Tarjeta 1: Destacada con borde sutil fucsia y badge "Más rápida" en amarillo #FFD000 -->
+      <article role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full p-4 rounded-card bg-grafito border border-fucsia-chicha/60 shadow-lg flex items-stretch gap-3.5 transition-colors duration-state-change ease-state-change hover:border-fucsia-chicha focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+        <!-- Barra lateral azul -->
+        <span class="w-1.5 rounded-full bg-azul-cobalto shrink-0" aria-hidden="true"></span>
+
+        <div class="flex-1 min-w-0 flex flex-col gap-2">
+          <!-- Fila superior: Línea + Badge "Más rápida" -->
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-blanco">
+              Línea 1 · Directo
+            </span>
+            <span data-design-text-token="label-sm" class="shrink-0 px-2.5 py-1 rounded-full bg-amarillo-sol text-negro-carbon font-label text-label-sm">
+              Más rápida
+            </span>
+          </div>
+
+          <!-- Letrero -->
+          <div class="w-full px-2.5 py-1.5 rounded-sm bg-led-negro border border-blanco/10">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol tracking-wide">
+              CENTRO - REAL PLAZA - UNC
+            </p>
+          </div>
+
+          <!-- Tiempo estimado y tarifa -->
+          <div class="flex items-center justify-between gap-2 pt-0.5">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-blanco tabular-nums">
+              14 min · Cada 5 min
+            </span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-blanco tabular-nums">
+              S/ 1.00
+            </span>
+          </div>
+
+          <!-- Texto pequeño descripción combi -->
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">
+            Combi blanca con franja azul
+          </p>
+        </div>
+      </article>
+
+      <!-- Tarjeta 2: Línea 14 -->
+      <article role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full p-4 rounded-card bg-grafito border border-blanco/10 shadow-lg flex items-stretch gap-3.5 transition-colors duration-state-change ease-state-change hover:border-blanco/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cian-electrico">
+        <!-- Barra lateral verde esmeralda -->
+        <span class="w-1.5 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+
+        <div class="flex-1 min-w-0 flex flex-col gap-2">
+          <!-- Fila superior: Línea -->
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-blanco">
+              Línea 14 · Caminata 4 min
+            </span>
+          </div>
+
+          <!-- Letrero -->
+          <div class="w-full px-2.5 py-1.5 rounded-sm bg-led-negro border border-blanco/10">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol tracking-wide">
+              MERCADO - UPN - REAL PLAZA
+            </p>
+          </div>
+
+          <!-- Tiempo estimado y tarifa -->
+          <div class="flex items-center justify-between gap-2 pt-0.5">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-blanco tabular-nums">
+              19 min · Cada 8 min
+            </span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-blanco tabular-nums">
+              S/ 1.00
+            </span>
+          </div>
+
+          <!-- Texto pequeño descripción combi -->
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">
+            Combi blanca con franja verde y amarilla
+          </p>
+        </div>
+      </article>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const originInput = document.getElementById('origin-input');
+      const destInput = document.getElementById('dest-input');
+      const clearBtn = document.getElementById('clear-dest');
+      const swapBtn = document.getElementById('swap-btn');
+      const placeChips = document.querySelectorAll('.place-chip');
+
+      clearBtn.addEventListener('click', () => {
+        destInput.value = '';
+        destInput.focus();
+      });
+
+      swapBtn.addEventListener('click', () => {
+        const temp = originInput.value;
+        originInput.value = destInput.value;
+        destInput.value = temp;
+      });
+
+      placeChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          destInput.value = chip.dataset.place || '';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

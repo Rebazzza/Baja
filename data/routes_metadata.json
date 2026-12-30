@@ -1,0 +1,82 @@
+[
+  {
+    "id": "linea-01",
+    "codigo": "Línea 1",
+    "empresa": "Empresa de Transportes Cajamarca Express S.A.",
+    "colores": ["#1E40AF", "#FFFFFF"],
+    "descripcion_visual": "Combi blanca con franja lateral azul oscuro",
+    "letrero_frontal": "CENTRO - REAL PLAZA - UNC - BAÑOS DEL INCA",
+    "foto_url": "/images/rutas/linea-01.jpg",
+    "tarifas": {
+      "general": 1.0,
+      "universitario": 0.5,
+      "escolar": 0.5,
+      "tramo_largo": 1.5,
+      "nocturna": 1.5,
+      "feriado": 1.5
+    },
+    "horario_aprox": "05:45 - 21:30",
+    "frecuencia_min": 5,
+    "estado": "activa",
+    "variantes": [
+      {
+        "id": "linea-01-ida",
+        "tipo": "ida",
+        "etiqueta": "Ida (Centro → UNC → Baños del Inca)",
+        "geojson_url": "/data/geojson/linea-01-ida.geojson",
+        "color_trazo": "#2563EB",
+        "notas": "Baja por Jr. Amalia Puga y toma Av. Atahualpa directo hacia UNC y Baños del Inca."
+      },
+      {
+        "id": "linea-01-vuelta",
+        "tipo": "vuelta",
+        "etiqueta": "Vuelta (Baños del Inca → Qhapaq Ñan → Centro)",
+        "geojson_url": "/data/geojson/linea-01-vuelta.geojson",
+        "color_trazo": "#DC2626",
+        "notas": "Retorna por Av. Manco Cápac, rodea Qhapaq Ñan y sube por Mercado Central."
+      }
+    ],
+    "ultima_verificacion": "2026-12-30",
+    "notas": "Ruta troncal de alta demanda estudiantil. Pasa frente a la puerta principal de la UNC (datos referenciales mock)."
+  },
+  {
+    "id": "linea-14",
+    "codigo": "Línea 14",
+    "empresa": "Transportes Cumbe Mayo S.R.L.",
+    "colores": ["#059669", "#FACC15", "#FFFFFF"],
+    "descripcion_visual": "Combi blanca con franja verde esmeralda y línea amarilla",
+    "letrero_frontal": "MERCADO - UPN - REAL PLAZA - AEROPUERTO",
+    "foto_url": "/images/rutas/linea-14.jpg",
+    "tarifas": {
+      "general": 1.0,
+      "universitario": 0.5,
+      "escolar": 0.5,
+      "tramo_largo": 1.5,
+      "nocturna": 1.5
+    },
+    "horario_aprox": "06:00 - 21:00",
+    "frecuencia_min": 8,
+    "estado": "activa",
+    "variantes": [
+      {
+        "id": "linea-14-circular",
+        "tipo": "circular",
+        "etiqueta": "Circuito Urbano (Mercado → UPN → Real Plaza → Hospital)",
+        "geojson_url": "/data/geojson/linea-14-circular.geojson",
+        "color_trazo": "#059669",
+        "notas": "Circuito continuo en sentido horario conectando zona norte y hospitales."
+      },
+      {
+        "id": "linea-14-ramal-aeropuerto",
+        "tipo": "ramal",
+        "etiqueta": "Ramal Aeropuerto (UPN → Av. Hoyos Rubio → Aeropuerto)",
+        "geojson_url": "/data/geojson/linea-14-ramal-aeropuerto.geojson",
+        "color_trazo": "#D97706",
+        "horario_especifico": "06:30 - 19:00",
+        "notas": "Extensión cada 2 unidades hacia el Aeropuerto Armando Revoredo Iglesias."
+      }
+    ],
+    "ultima_verificacion": "2026-12-30",
+    "notas": "Ideal para llegar a UPN, Real Plaza y el Aeropuerto desde el centro (datos referenciales mock)."
+  }
+]

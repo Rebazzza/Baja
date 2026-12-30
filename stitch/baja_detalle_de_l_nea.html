@@ -1,0 +1,331 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Baja! — Detalle de Línea</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'negro-carbon': '#121318',
+        'mapa-fondo': '#171923',
+        'grafito': '#1D1F27',
+        'dock-oscuro': '#0B0C10',
+        'led-negro': '#090A0D',
+        'fucsia-chicha': '#FF2A85',
+        'amarillo-sol': '#FFD000',
+        'cian-electrico': '#22D3EE',
+        'azul-cobalto': '#2563EB',
+        'blanco': '#FFFFFF',
+        'gris-plata': '#94A3B8',
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'error': '#EF4444',
+        'dark-surface': '#121318',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-low': '#171923',
+        'dark-surface-container-lowest': '#0B0C10',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-primary': '#BA005C',
+        'dark-on-primary': '#FFFFFF',
+        'dark-secondary': '#FFD000',
+        'dark-on-secondary': '#121318',
+        'dark-outline': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card': '20px',
+        'sheet': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-negro-carbon text-blanco font-body antialiased selection:bg-fucsia-chicha selection:text-blanco">
+
+  <div class="relative w-full min-h-[884px] bg-negro-carbon flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. MITAD SUPERIOR (38%): Mapa urbano oscuro minimalista con trazo completo de la ruta -->
+    <section class="relative w-full h-[335px] min-h-[320px] bg-mapa-fondo overflow-hidden shrink-0" aria-label="Mapa del recorrido completo" data-stitch-vh="h-[335px]===h-[38vh]">
+      <svg class="w-full h-full" viewBox="0 0 390 336" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <filter id="route-glow" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="4.5" result="blur"></feGaussianBlur>
+            <feMerge>
+              <feMergeNode in="blur"></feMergeNode>
+              <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Fondo del mapa -->
+        <rect width="390" height="336" fill="#171923"></rect>
+
+        <!-- Manzanas urbanas sutiles -->
+        <g fill="#1C1F2B">
+          <rect x="22" y="28" width="66" height="48" rx="6"></rect>
+          <rect x="104" y="24" width="80" height="52" rx="6"></rect>
+          <rect x="200" y="28" width="76" height="48" rx="6"></rect>
+          <rect x="292" y="26" width="72" height="50" rx="6"></rect>
+          <rect x="20" y="96" width="68" height="60" rx="6"></rect>
+          <rect x="104" y="98" width="80" height="58" rx="6"></rect>
+          <rect x="200" y="96" width="78" height="60" rx="6"></rect>
+          <rect x="294" y="98" width="70" height="56" rx="6"></rect>
+          <rect x="24" y="176" width="64" height="64" rx="6"></rect>
+          <rect x="106" y="174" width="78" height="66" rx="6"></rect>
+          <rect x="202" y="176" width="74" height="62" rx="6"></rect>
+          <rect x="292" y="174" width="72" height="64" rx="6"></rect>
+          <rect x="22" y="258" width="66" height="54" rx="6"></rect>
+          <rect x="106" y="256" width="78" height="56" rx="6"></rect>
+          <rect x="202" y="258" width="76" height="52" rx="6"></rect>
+          <rect x="294" y="256" width="70" height="54" rx="6"></rect>
+        </g>
+
+        <!-- Red de calles secundarias -->
+        <g stroke="#252938" stroke-width="2.5" stroke-linecap="round">
+          <path d="M-10 86 L400 84"></path>
+          <path d="M-10 166 L400 164"></path>
+          <path d="M-10 248 L400 246"></path>
+          <path d="M96 -10 L94 346"></path>
+          <path d="M192 -10 L190 346"></path>
+          <path d="M284 -10 L282 346"></path>
+        </g>
+
+        <!-- Avenidas principales -->
+        <g stroke="#2F3548" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-10 220 Q 115 200 215 165 T 400 105"></path>
+          <path d="M60 -10 L 142 180 L 210 346"></path>
+          <path d="M330 -10 L 270 165 L 220 346"></path>
+        </g>
+
+        <!-- Trazo completo de la ruta en Cian Eléctrico (#22D3EE) -->
+        <path d="M 64 252 L 116 204 L 166 184 L 228 156 L 284 128 L 328 96" stroke="#22D3EE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#route-glow)"></path>
+
+        <!-- Flechas direccionales sobre la ruta -->
+        <g stroke="#121318" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 106 205 L 116 204 L 115 214"></path>
+          <path d="M 192 166 L 202 168 L 198 177"></path>
+          <path d="M 274 126 L 284 128 L 280 137"></path>
+        </g>
+
+        <!-- Pin de inicio (Centro) -->
+        <g transform="translate(64, 252)">
+          <circle cx="0" cy="0" r="10" fill="#22D3EE" fill-opacity="0.25"></circle>
+          <circle cx="0" cy="0" r="6" fill="#22D3EE" stroke="#121318" stroke-width="2.5"></circle>
+          <rect x="-24" y="12" width="48" height="18" rx="9" fill="#1D1F27" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1"></rect>
+          <text x="0" y="24" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700">Centro</text>
+        </g>
+
+        <!-- Pin de destino (Baños del Inca) -->
+        <g transform="translate(324, 114)">
+          <circle cx="0" cy="0" r="12" fill="#FFD000" fill-opacity="0.25"></circle>
+          <path d="M0 -18 C-7 -18 -12 -12.5 -12 -6 C-12 2 0 11 0 11 C0 11 12 2 12 -6 C12 -12.5 7 -18 0 -18 Z" fill="#FFD000" stroke="#121318" stroke-width="2"></path>
+          <circle cx="0" cy="-6" r="3.5" fill="#121318"></circle>
+          <rect x="-110" y="-15" width="92" height="18" rx="9" fill="#1D1F27" stroke="#FFD000" stroke-opacity="0.55" stroke-width="1"></rect>
+          <text x="-64" y="-3" text-anchor="middle" fill="#FFD000" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700">Baños del Inca</text>
+        </g>
+      </svg>
+
+      <!-- Controles circulares flotantes superiores -->
+      <header class="absolute top-0 inset-x-0 z-10 px-page-margin pt-4 flex items-center justify-between">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Volver al mapa" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-grafito/90 backdrop-blur-md border border-blanco/10 text-blanco shadow-lg transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <button id="fav-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Guardar línea en favoritos" aria-pressed="false" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-grafito/90 backdrop-blur-md border border-blanco/10 text-blanco shadow-lg transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fucsia-chicha">
+          <span id="fav-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+        </button>
+      </header>
+    </section>
+
+    <!-- 2. MITAD INFERIOR (62%): Bottom sheet redondeado (28px arriba) en carbón mate #121318 -->
+    <main class="relative z-20 -mt-6 flex-1 w-full rounded-t-sheet bg-negro-carbon border-t border-blanco/10 px-page-margin pt-3 pb-5 flex flex-col justify-between gap-gutter-md shadow-2xl">
+
+      <div class="flex flex-col gap-gutter-md">
+        <!-- Tirador sutil arriba -->
+        <div class="w-full flex justify-center pb-1" aria-hidden="true">
+          <span class="w-10 h-1 rounded-full bg-blanco/20"></span>
+        </div>
+
+        <!-- Cabecera: Línea 1 + Cajamarca Express S.A. + Badge Cada 5 min -->
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex flex-col gap-0.5">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-blanco">Línea 1</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-gris-plata">Cajamarca Express S.A.</p>
+          </div>
+          <span data-design-text-token="label-sm" class="shrink-0 px-3 py-1.5 rounded-full bg-amarillo-sol text-negro-carbon font-label text-label-sm font-bold tabular-nums">
+            Cada 5 min
+          </span>
+        </div>
+
+        <!-- Letrero de parabrisas estilo pantalla LED -->
+        <div class="w-full px-3.5 py-2.5 rounded-md bg-led-negro border border-amarillo-sol/35 flex items-center justify-center shadow-inner">
+          <p id="led-sign" data-design-text-token="label-sm" class="font-label text-label-sm text-amarillo-sol text-center tracking-wider uppercase">
+            CENTRO · REAL PLAZA · UNC · BAÑOS DEL INCA
+          </p>
+        </div>
+
+        <!-- Identificador visual de la combi -->
+        <div class="w-full px-3.5 py-2.5 rounded-lg bg-grafito border border-blanco/10 flex items-center gap-3">
+          <!-- Ilustración minimalista lateral de combi blanca con franja lateral azul oscuro -->
+          <svg width="64" height="32" viewBox="0 0 64 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0" aria-hidden="true">
+            <!-- Carrocería blanca -->
+            <path d="M6 23V12C6 8.5 8.5 6 12 6H45C49 6 52.5 8.5 54.5 12L57.5 17C58 17.8 58.2 18.8 58.2 19.8V23C58.2 24.1 57.3 25 56.2 25H8C6.9 25 6 24.1 6 23Z" fill="#F8FAFC"></path>
+            <!-- Ventanas oscuras -->
+            <rect x="10" y="9" width="10" height="6" rx="1.5" fill="#1E293B"></rect>
+            <rect x="22" y="9" width="11" height="6" rx="1.5" fill="#1E293B"></rect>
+            <rect x="35" y="9" width="9" height="6" rx="1.5" fill="#1E293B"></rect>
+            <path d="M46 9H48.5C50.2 9 51.8 10.1 52.6 11.7L54.2 15H46V9Z" fill="#1E293B"></path>
+            <!-- Franja lateral azul oscuro -->
+            <rect x="6" y="17.5" width="52" height="3.5" fill="#1E3A8A"></rect>
+            <!-- Faro -->
+            <rect x="55" y="19.5" width="3" height="2.2" rx="1" fill="#FFD000"></rect>
+            <!-- Ruedas -->
+            <circle cx="16" cy="25.5" r="4" fill="#0B0C10" stroke="#94A3B8" stroke-width="1.5"></circle>
+            <circle cx="47" cy="25.5" r="4" fill="#0B0C10" stroke="#94A3B8" stroke-width="1.5"></circle>
+          </svg>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-blanco">
+            Combi blanca con franja azul oscuro
+          </p>
+        </div>
+
+        <!-- Selector de variantes tipo tabs horizontales: Ida / Vuelta -->
+        <div class="w-full grid grid-cols-2 border-b border-blanco/10" role="tablist" aria-label="Sentido del recorrido">
+          <button type="button" role="tab" aria-selected="true" data-direction="ida" class="dir-tab pb-2.5 text-center font-label text-label-lg text-blanco border-b-2 border-fucsia-chicha transition-colors duration-state-change ease-state-change focus-visible:outline-none">
+            <span data-design-text-token="label-lg">Ida</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-direction="vuelta" class="dir-tab pb-2.5 text-center font-label text-label-lg text-gris-plata border-b-2 border-transparent hover:text-blanco transition-colors duration-state-change ease-state-change focus-visible:outline-none">
+            <span data-design-text-token="label-lg">Vuelta</span>
+          </button>
+        </div>
+
+        <!-- Fila de 3 tarjetas compactas de tarifas (#1D1F27) -->
+        <div class="w-full grid grid-cols-3 gap-gutter-sm">
+          <div class="p-3 rounded-lg bg-grafito border border-blanco/10 flex flex-col items-center justify-center gap-0.5 text-center">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">General</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-blanco tabular-nums">S/ 1.00</span>
+          </div>
+          <div class="p-3 rounded-lg bg-grafito border border-blanco/10 flex flex-col items-center justify-center gap-0.5 text-center">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">Univ.</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-blanco tabular-nums">S/ 0.50</span>
+          </div>
+          <div class="p-3 rounded-lg bg-grafito border border-blanco/10 flex flex-col items-center justify-center gap-0.5 text-center">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata">Nocturna</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-blanco tabular-nums">S/ 1.50</span>
+          </div>
+        </div>
+
+        <!-- Horario discreto debajo -->
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-gris-plata text-center tabular-nums">
+          Horario aprox: 05:45 – 21:30
+        </p>
+      </div>
+
+      <!-- Botón principal ancho al fondo en fucsia chicha #FF2A85 -->
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-3.5 px-5 rounded-card bg-fucsia-chicha text-blanco font-label text-label-lg font-bold shadow-lg transition-transform duration-state-change ease-state-change active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amarillo-sol">
+        <span data-design-text-token="label-lg">Seguir recorrido</span>
+      </button>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const favBtn = document.getElementById('fav-btn');
+      const favIcon = document.getElementById('fav-icon');
+      favBtn.addEventListener('click', () => {
+        const isFav = favBtn.getAttribute('aria-pressed') === 'true';
+        favBtn.setAttribute('aria-pressed', String(!isFav));
+        favBtn.classList.toggle('text-fucsia-chicha', !isFav);
+        favBtn.classList.toggle('text-blanco', isFav);
+        favIcon.style.fontVariationSettings = !isFav ? "'FILL' 1" : "'FILL' 0";
+      });
+
+      const ledSign = document.getElementById('led-sign');
+      const dirTabs = document.querySelectorAll('.dir-tab');
+      const signs = {
+        ida: 'CENTRO · REAL PLAZA · UNC · BAÑOS DEL INCA',
+        vuelta: 'BAÑOS DEL INCA · UNC · REAL PLAZA · CENTRO'
+      };
+
+      dirTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          dirTabs.forEach((t) => {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('text-blanco', 'border-fucsia-chicha');
+            t.classList.add('text-gris-plata', 'border-transparent');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.remove('text-gris-plata', 'border-transparent');
+          tab.classList.add('text-blanco', 'border-fucsia-chicha');
+          ledSign.textContent = signs[tab.dataset.direction] || signs.ida;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
